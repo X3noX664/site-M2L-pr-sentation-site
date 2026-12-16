@@ -1,44 +1,615 @@
+/*
+ * Fichier : main.css
+ * Version : 2.0
+ * Auteur  : Enzo Lacroix
+ * Date    : 16/12/2026
+ * Rôle    : feuille de style UNIQUE du site de la Maison des Ligues de Lorraine,
+ *           utilisée par toutes les pages (accueil, karaté, hockey, rugby,
+ *           mentions légales, confidentialité).
+ *           Partie A (1 à 10) : mise en page de base.
+ *           Partie B (B1 à B12) : style vert et or, qui remplace la partie A
+ *           quand une règle existe dans les deux.
+ *           Toute la mise en forme est faite ici, jamais dans le HTML.
+ */
+
+/* Police des titres (Google Fonts). Le @import doit être tout en haut du fichier. */
+@import url("https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&display=swap");
+
+/* ========== 1. BASE : réglages valables pour toute la page ========== */
 body {
-    margin:0;
-    padding: 0%;
+    margin: 0;
+    padding: 0;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: #222222;
+    background-color: #f4f6f9;
+    line-height: 1.6;
 }
 
+h1,
+h2 {
+    color: #12355b;
+    font-family: 'Oswald', sans-serif;   /* police sportive pour les titres */
+}
+
+/* Les liens ont la couleur bleue du site, et changent au survol */
+a {
+    color: #1f6fb2;
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: #d1495b;
+}
+
+/* ========== 2. EN-TÊTE : logo + liens vers les pages du site ========== */
 header {
     display: flex;
-    justify-content: flex-start;
+    align-items: center;
+    background-color: #ffffff;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
     width: 100%;
-    height: 3em;
-    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    min-height: 4em;
 }
 
 header div {
     display: flex;
+    align-items: center;
+}
+
+/* Le logo est réduit pour tenir dans l'en-tête */
+.logo {
+    height: 3em;
+    margin: 0.5em 1.5em;
 }
 
 header a {
     text-decoration: none;
     color: black;
-    padding: 1em 2em 1em 2em;
-}
-.logo_div {
-    width: auto;
-    height: 100%;
+    padding: 1.2em 2em;
+    transition: background-color 0.3s;
 }
 
-.logo {
-    margin: 10%
+/* Au survol, le lien de l'en-tête change de fond */
+header a:hover {
+    background-color: #dbe7f3;
+    color: #12355b;
 }
 
+/* ========== 3. MENU DES RUBRIQUES (liens vers les ancres) ========== */
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    background-color: #12355b;
+
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 1em 1.5em;
+    transition: background-color 0.3s;
+}
+
+#nav_mouseOver {
+     max-height: 300px;
+}
+
+/* ========== 4. IMAGES ========== */
 .accueil_image_top {
     width: 100%;
-    height: 100%;
-    opacity: 100%;
+    height: auto;
+    display: block;
 }
-
 
 .img80pourcent {
     width: 80%;
-    height: 100%;
-    padding-left: 10%;
-} 
+    height: auto;
+    margin-left: 10%;
+}
+
+section img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ========== 5. CONTENU : une carte blanche par section ========== */
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 1em;
+}
+
+section {
+    background-color: #ffffff;
+    border: 1px solid #d5dbe3;
+    border-left: 6px solid #1f6fb2;
+    border-radius: 6px;
+    margin: 1.5em 0;
+    padding: 1em 1.5em;
+}
+
+/* Le lien "Retour au menu" est aligné à droite en bas de section */
+.retour_menu {
+    text-align: right;
+}
+
+/* ========== 6. TABLEAUX ========== */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 1em 0;
+}
+
+caption {
+    font-weight: bold;
+    padding: 0.5em;
+}
+
+th,
+td {
+    border: 1px solid #b8c2cf;
+    padding: 0.6em;
+    text-align: left;
+}
+
+th {
+    background-color: #12355b;
+    color: #ffffff;
+}
+
+/* Une ligne sur deux est grisée pour faciliter la lecture */
+tr:nth-child(even) td {
+    background-color: #eef2f7;
+}
+
+/* ========== 7. VIDÉO ========== */
+.video_sport {
+    width: 100%;
+    max-width: 640px;
+    display: block;
+    margin: 1em auto;
+}
+
+/* ========== 8. FORMULAIRE DE CONTACT ========== */
+form label {
+    display: block;
+    margin-top: 1em;
+    font-weight: bold;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    max-width: 500px;
+    padding: 0.5em;
+    border: 1px solid #b8c2cf;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+form button {
+    margin-top: 1em;
+    padding: 0.7em 1.5em;
+    background-color: #1f6fb2;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+form button:hover {
+    background-color: #d1495b;
+}
+
+/* Messages affichés par le JavaScript sous le formulaire */
+.message_erreur {
+    color: #b00020;
+    font-weight: bold;
+}
+
+.message_succes {
+    color: #1b7a3d;
+    font-weight: bold;
+}
+
+/* ========== 9 bis. PAGE RUGBY À 15 (rugby-a-15-etienne.html) ========== */
+/* Cette page n'a pas de balise <main> : les sections sont directement dans
+   le <body>. On leur donne donc la même largeur centrée que dans <main>. */
+body > section {
+    box-sizing: border-box;
+    width: calc(100% - 2em);
+    max-width: 1000px;
+    margin: 1.5em auto;
+}
+
+/* Le logo est dans une <div class="div_logo"> à l'intérieur de l'en-tête */
+.div_logo {
+    display: flex;
+    align-items: center;
+}
+
+/* Dans la section "regles", le <h2> contient un paragraphe entier :
+   on l'affiche comme du texte normal et non comme un grand titre */
+#regles h2 {
+    font-size: 1em;
+    font-weight: normal;
+    color: #222222;
+}
+
+/* Les <li> des catégories sont directement dans la section (sans <ul>) */
+section > li {
+    margin-left: 1.5em;
+}
+
+/* Le planning à 8 colonnes défile horizontalement sur petit écran */
+#planning {
+    overflow-x: auto;
+}
+
+/* ========== 10. PIED DE PAGE ========== */
+footer {
+    background-color: #12355b;
+    color: #ffffff;
+    text-align: center;
+    padding: 1.5em 1em;
+    margin-top: 2em;
+}
+
+footer a {
+    color: #ffffff;
+}
+
+
+/* ##################################################################
+ * PARTIE B : STYLE DU SITE (vert pelouse et or, toutes les pages)
+ * Placée APRÈS la partie A : quand une règle existe dans les deux
+ * parties, c'est celle de la partie B qui gagne.
+ * ################################################################## */
+
+/* ========== B1. COULEURS : on les note une fois, on les réutilise ========== */
+/* var(--vert) = "va chercher la couleur --vert" */
+:root {
+    --vert: #1b5e20;        /* vert pelouse, couleur principale */
+    --vert-clair: #e8f5e9;
+    --or: #f9a825;          /* couleur d'accent */
+    --texte: #222222;
+}
+
+/* ========== B2. EN-TÊTE ========== */
+header {
+    position: sticky;       /* l'en-tête reste collé en haut quand on descend */
+    top: 0;
+    z-index: 10;            /* passe au-dessus du reste de la page */
+}
+
+/* Lien de la page où on se trouve */
+header a.page_active {
+    border-bottom: 3px solid var(--or);
+    font-weight: bold;
+}
+
+/* ========== B3. MENU DES RUBRIQUES ========== */
+nav {
+    background-color: var(--vert);
+}
+
+nav a:hover {
+    background-color: var(--or);
+    color: var(--texte);
+}
+
+/* ========== B4. GRAND TITRE (bandeau) ========== */
+h1 {
+    margin: 0;
+    padding: 1.5em 1em;
+    text-align: center;
+    font-size: 2.5em;
+    color: #ffffff;
+    /* 2 fonds empilés : d'abord les lignes blanches, puis le dégradé vert */
+    background:
+        /* lignes de terrain : 2px blancs transparents tous les 80px */
+        repeating-linear-gradient(90deg,
+            rgba(255, 255, 255, 0.12) 0 2px,
+            transparent 2px 80px),
+        /* dégradé : du vert foncé vers un vert plus clair */
+        linear-gradient(135deg, var(--vert), #43a047);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* Bandeau avec photo : un voile vert par-dessus l'image pour que le texte reste lisible */
+h1.bandeau_photo {
+    background-size: cover;      /* la photo remplit tout le bandeau */
+    background-position: center;
+}
+
+.bandeau_rugby {
+    background-image:
+        /* lignes de terrain par-dessus la photo */
+        repeating-linear-gradient(90deg,
+            rgba(255, 255, 255, 0.18) 0 2px,
+            transparent 2px 80px),
+        linear-gradient(rgba(27, 94, 32, 0.75), rgba(27, 94, 32, 0.75)),
+        url("../img/rugby1.png");
+}
+
+/* "h1." devant : plus prioritaire que h1.bandeau_photo, sinon ses tailles sont ignorées */
+h1.bandeau_hockey {
+    /* un palet = un ovale blanc transparent, rangé dans une variable pour ne l'écrire qu'une fois */
+    --palet: radial-gradient(ellipse 22px 9px,
+        transparent 70%,                   /* intérieur vide */
+        rgba(255, 255, 255, 0.35) 72%,     /* contour blanc */
+        rgba(255, 255, 255, 0.35) 90%,
+        transparent 92%);
+    /* 9 palets + le voile vert + la photo = 11 fonds */
+    background-image:
+        var(--palet), var(--palet), var(--palet),
+        var(--palet), var(--palet), var(--palet),
+        var(--palet), var(--palet), var(--palet),
+        linear-gradient(rgba(27, 94, 32, 0.75), rgba(27, 94, 32, 0.75)),
+        url("../img/hockey4.jpg");
+    /* chaque palet occupe 50 x 24 px ; le voile et la photo remplissent tout */
+    background-size:
+        50px 24px, 50px 24px, 50px 24px,
+        50px 24px, 50px 24px, 50px 24px,
+        50px 24px, 50px 24px, 50px 24px,
+        cover, cover;
+    background-repeat: no-repeat;
+    /* positions choisies "au hasard" à la main (x y), écartées pour ne pas se toucher */
+    background-position:
+        6% 12%,  23% 82%,  37% 8%,
+        49% 92%, 63% 14%,  76% 76%,
+        91% 22%, 11% 50%,  96% 68%,
+        center,  center;
+}
+
+/* Karaté : des traits blancs en zigzag (comme une ceinture nouée), même style que le rugby.
+   Le motif est un petit dessin SVG de 40 x 48 px répété sur tout le bandeau :
+   2 zigzags proches (= une ceinture), puis un grand espace avant la suivante. */
+.bandeau_karate {
+    background:
+        url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='40' height='48'><g fill='none' stroke='white' stroke-opacity='0.18' stroke-width='2'><polyline points='0,24 20,8 40,24'/><polyline points='0,31 20,15 40,31'/></g></svg>"),
+        linear-gradient(135deg, var(--vert), #43a047);
+}
+
+/* ========== B5. SECTIONS (cartes) ========== */
+section {
+    border-left-color: var(--vert);
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    padding: 1.5em 2em;
+    scroll-margin-top: 6em; /* le titre n'est pas caché sous l'en-tête collé */
+}
+
+section h2 {
+    color: var(--vert);
+    border-bottom: 2px solid var(--or);
+    padding-bottom: 0.3em;
+    display: inline-block;  /* le trait fait la largeur du texte */
+}
+
+/* Texte justifié = bords gauche et droit bien alignés */
+section p {
+    text-align: justify;
+}
+
+/* ========== B6. IMAGES ========== */
+.img60pourcent {
+    display: block;
+    width: 60%;
+    margin: 1.5em auto;     /* "auto" à gauche et à droite = centrée */
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s;
+}
+
+.img60pourcent:hover {
+    transform: scale(1.03); /* petit zoom au survol */
+}
+
+/* Vidéo YouTube : prend toute la largeur en gardant la forme 16/9 */
+.video_youtube {
+    display: block;
+    width: 100%;
+    max-width: 720px;
+    aspect-ratio: 16 / 9;
+    margin: 1em auto;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Les photos des sections (hockey, karaté) : centrées et arrondies */
+section > img {
+    display: block;
+    margin: 1em auto;
+    border-radius: 10px;
+}
+
+/* Lien "Retour au menu" plus discret */
+.retour_menu a {
+    font-size: 0.9em;
+    color: var(--vert);
+}
+
+/* ========== B7. LISTE DES CATÉGORIES : des petites étiquettes ========== */
+#categories ul {
+    list-style: none;       /* enlève les puces */
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;        /* passe à la ligne si pas assez de place */
+    gap: 0.6em;
+}
+
+#categories li {
+    background-color: var(--vert-clair);
+    border: 1px solid var(--vert);
+    border-radius: 20px;
+    padding: 0.4em 1em;
+}
+
+/* ========== B8. TABLEAU DU PLANNING ========== */
+th {
+    background-color: var(--vert);
+    text-align: center;
+}
+
+td {
+    text-align: center;
+    font-size: 0.9em;
+}
+
+/* Case vide = pas d'entraînement ce jour-là */
+td:empty {
+    background-color: #f2f2f2;
+}
+
+/* La ligne survolée est mise en avant */
+tbody tr:hover td {
+    background-color: #fff8e1;
+}
+
+caption {
+    font-size: 1.2em;
+    color: var(--vert);
+}
+
+/* ========== B8 bis. FORMULAIRE ========== */
+form button {
+    background-color: var(--vert);
+}
+
+form input:focus,
+form textarea:focus {
+    outline: 2px solid var(--or);  /* le champ actif est entouré */
+}
+
+/* ========== B9. PIED DE PAGE ========== */
+footer {
+    background-color: var(--vert);
+    border-top: 4px solid var(--or);
+}
+
+/* ========== B9 bis. CONFORT DE LECTURE (surtout la page d'accueil) ========== */
+/* Défilement doux quand on clique sur un lien du menu */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Une ligne trop longue fatigue les yeux : on limite la largeur du texte */
+main {
+    max-width: 900px;
+}
+
+section p {
+    font-size: 1.05em;
+    line-height: 1.75;          /* plus d'espace entre les lignes */
+    margin: 0 0 1em 0;          /* espace sous chaque paragraphe */
+}
+
+/* La 1re phrase sous un titre est un peu plus grande */
+section h2 + p {
+    font-size: 1.12em;
+    color: #444444;
+}
+
+/* Grande image de la page d'accueil : hauteur limitée, sans déformation */
+.accueil_image_top {
+    max-height: 380px;
+    object-fit: cover;
+}
+
+/* Listes plus aérées */
+section li {
+    margin-bottom: 0.4em;
+}
+
+/* Tableaux : coins arrondis et ombre légère */
+table {
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* Liens du pied de page soulignés seulement au survol */
+footer a {
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+    color: var(--or);
+}
+
+/* ========== B10. PETITS ÉCRANS (téléphone) ========== */
+/* Ces règles ne s'appliquent que si l'écran fait moins de 700px de large */
+@media (max-width: 700px) {
+    header div {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    header a {
+        padding: 0.8em 1em;
+    }
+
+    h1 {
+        font-size: 1.6em;
+    }
+
+    .img60pourcent {
+        width: 100%;
+    }
+
+    section {
+        padding: 1em;
+    }
+}
+
+/* ========== B11. LIENS DANS LE TEXTE ========== */
+/* Soulignement doré et décalé sous le texte, au lieu du trait bleu par défaut */
+section a {
+    color: var(--vert);
+    font-weight: 600;
+    text-decoration: underline;
+    text-decoration-color: var(--or);
+    text-decoration-thickness: 2px;   /* trait plus épais */
+    text-underline-offset: 4px;       /* trait un peu plus bas que le texte */
+    transition: color 0.3s, background-color 0.3s;
+}
+
+/* Au survol : fond doré léger, comme un surligneur */
+section a:hover {
+    color: var(--texte);
+    background-color: rgba(249, 168, 37, 0.25);
+    border-radius: 3px;
+}
+
+/* Les liens du menu ont un petit trait doré qui apparaît au survol */
+nav a {
+    border-bottom: 3px solid transparent;
+}
+
+nav a:hover {
+    border-bottom-color: #ffffff;
+}
+
+/* ========== B12. APPARITION DES SECTIONS ========== */
+/* Animation : la section part de 20px plus bas et transparente,
+   puis remonte et apparaît */
+@keyframes apparition {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+section {
+    animation: apparition 0.6s ease-out;
+}

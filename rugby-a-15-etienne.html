@@ -1,46 +1,222 @@
 <!DOCTYPE html>
+<!--
+    Fichier : rugby-a-15-etienne.html
+    Auteur  : Étienne (base), ajustements Enzo Lacroix
+    Date    : 16/12/2026
+    Rôle    : page du rugby à 15 : historique, règles, entraîneurs, catégories, planning, vidéo, contact.
+    Style   : tout est dans css/main.css (aucun style dans le HTML).
+-->
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="img/favicon.png">
     <link rel="stylesheet" href="css/main.css">
-    <title>Rugby a 15</title>
+    <title>Rugby à 15 - Maison des Ligues de Lorraine</title>
 </head>
-<body style="margin: 2%;">
-    <header>
+<body>
+    <!-- EN-TÊTE : logo et liens vers les pages du site -->
+    <header id="haut">
       <div>
-          <a href="index-enzo.html">Page d'accueil</a>
-          <a href="karate-rafael.html">Karate</a>
-          <a href="hockey-matheo.html">Hockey</a>
-          <a href="rugby-a-15-etienne.html">Rubgy à 15</a>
+        <div class="div_logo"> <img class="logo" src="img/logo.png" alt="Logo M2L"> </div>
+        <a href="index-enzo.html">Page d'accueil</a>
+        <a href="karate-rafael.html">Karaté</a>
+        <a href="hockey-matheo.html">Hockey</a>
+        <a href="rugby-a-15-etienne.html" class="page_active">Rugby à 15</a>
       </div>
     </header>
     
-    <nav>
-        <a href="#regles">Règles</a>
+    <!-- MENU : liens vers les rubriques de la page (ancres) -->
+    <nav id="menu">
         <a href="#historique">Historique</a>
+        <a href="#regles">Règles</a>
         <a href="#entraineurs">Entraîneurs</a>
         <a href="#categories">Catégories</a>
-        <a href="#lieu">Lieu</a>
-        <a href="#jours">Entraînements</a>
-        <a href="#calendrier">Matchs</a>
+        <a href="#planning">Planning et adresse</a>
+        <a href="#video">Vidéo</a>
         <a href="#contact">Contact</a>
     </nav>
 
-    <section id="regles">
-        <h2>
-            Le rugby a 15 se joue par équipes de quinze joueurs sur le terrain. famille de sports collectifs, dont les 
-            spécificités sont les mêlées et les touches, mettant aux prises deux équipes qui se disputent un ballon ovale, joué à la main et au pied. L'essentiel du jeu consiste à tenter de faire progresser le ballon vers l'avant, c'est-à-dire l'en-but adverse, pour marquer des points grâce à un essai, un drop, ou une pénalité due à une faute adverse.
-        </h2>
-        <img src="https://www.lequipe.fr/_medias/img-photo-jpg/antoine-dupont-en-action-face-au-racing-92-pour-son-retour-j-b-autissier-l-equipe/1500000002322731/142:113,1629:1104-828-552-75/ac16f.jpg" class="img80pourcent"></img>
+    <!-- GRAND TITRE (bandeau) -->
+    <h1 class="bandeau_photo bandeau_rugby">Club de rugby à 15 de Metz</h1>
+
+    <!-- HISTORIQUE -->
+    <section id="historique">
+        <h2>Historique : un sport pour éduquer</h2>
+        <p>
+            Certaines études affirment que l'ancêtre du rugby est la soule, sport très pratiqué en France au Moyen Âge. La soule a en effet des 
+            caractéristiques communes avec le rugby, comme le knappan au pays de Galles, le hurling en Cornouailles et en Irlande, le calcio en 
+            Italie, qui sont joués à la même époque. Mais ces jeux se sont vite éteints à la fin du XVIIIe siècle, au contraire du folk football 
+            qui a trouvé refuge dans les collèges anglais. La variante originale a été inventée sur le terrain du principal collège de la ville 
+            de Rugby (Angleterre). En réalité, les origines du rugby sont bien plus complexes et s'inscrivent dans le contexte du développement 
+            de la pratique de sports « collectifs » dans l'éducation des public schools, notamment la Rugby School avec à sa tête le headmaster 
+            (directeur) Thomas Arnold, qui vise dans les années 1830 à éduquer les enfants des classes aisées (haute bourgeoisie et aristocratie). 
+            Cet éducateur britannique s'appuie alors sur les sports athlétiques, notamment le futur football rugby, pratique populaire lors des 
+            fêtes des campagnes et dont les valeurs viriles et guerrières doivent permettre à ces jeunes de pouvoir se maîtriser dans un affrontement 
+            violent, de fortifier leur corps pour mieux pouvoir le soumettre à la morale victorienne. Cette pratique sportive d'Arnold se diffuse 
+            progressivement dans d'autres écoles grâce aux élèves et aux enseignants passés par Rugby.
+        </p>
+        <img src="img/img/rugby2.png" alt="Les origines du rugby" class="img60pourcent">
     </section>
 
-    <section id="historique">
-        <h2></h2>
+    <!-- RÈGLES -->
+    <section id="regles">
+        <h2>Les règles</h2>
         <p>
-            Certaines études affirment que l'ancêtre du rugby est la soule, sport très pratiqué en France du Moyen Âge. La soule a en effet des caractéristiques communes avec le rugby, comme le knappan au pays de Galles, le hurling en Cornouailles et en Irlande, le calcio en Italie, qui sont joués à la même époque. Mais ces jeux se sont vite éteints à la fin du 18eme siècle, au contraire du folk football qui a trouvé refuge dans les collèges anglais. La variante originale a été inventée sur le terrain du principal collège de la ville de Rugby (Angleterre). En réalité, les origines du rugby sont bien plus complexes et s'inscrivent dans le contexte du développement de la pratique de sports « collectifs » dans l'éducation des public schools, notamment la Rugby School avec à sa tête le headmaster (directeur) Thomas Arnold, qui vise dans les années 1830 à éduquer les enfants des classes aisées (haute bourgeoisie et aristocratie). Cet éducateur britannique s'appuie alors sur les sports athlétiques, notamment le futur football rugby, pratique populaire lors des fêtes des campagnes et dont les valeurs viriles et guerrières doivent permettre à ces jeunes de pouvoir se maîtriser dans un affrontement violent, de fortifier leur corps pour mieux pouvoir le soumettre à la morale victorienne. Cette pratique sportive d'Arnold se diffuse progressivement dans d'autres écoles grâce aux élèves et aux enseignants passés par Rugby.
+            Le rugby à 15 se joue par équipes de quinze joueurs sur le terrain. De la famille des sports collectifs, les 
+            spécificités sont les mêlées et les touches, mettant aux prises deux équipes qui se disputent un ballon ovale, joué à la main et 
+            au pied. L'essentiel du jeu consiste à tenter de faire progresser le ballon vers l'avant, c'est-à-dire l'en-but adverse, pour marquer 
+            des points grâce à un essai, un drop, ou une pénalité due à une faute adverse.
+        </p>
+        <img src="img/img/rugby1.png" alt="Action de jeu au rugby à 15" class="img60pourcent">
+    </section>
+
+    <!-- ENTRAÎNEURS -->
+    <section id="entraineurs">
+        <h2>Les entraîneurs</h2>
+        <p>
+            Le club compte deux entraîneurs, répartis sur l'ensemble des catégories d'âge. Jérôme Daret a fait
+            toute sa carrière professionnelle à l'Union sportive dacquoise et compte plusieurs sélections internationales
+            en rugby à sept ; il nous a rejoints après sa retraite sportive. Guy Novès a fait sa carrière d'entraîneur
+            au Stade toulousain et a pris sa retraite après avoir été sélectionneur de l'équipe de France.
+            Ces deux entraîneurs assurent les entraînements, qui ont lieu toute la semaine sauf le samedi,
+            réservé aux matchs, et le dimanche, jour de repos.
         </p>
     </section>
+
+    <!-- CATÉGORIES D'ÂGE -->
+    <section id="categories">
+        <h2>Les catégories</h2>
+        <ul>
+            <li>Baby Rugby de 3 à 5 ans (M5-M6).</li>
+            <li>M8 de 6 à 7 ans.</li>
+            <li>M10 de 8 à 9 ans.</li>
+            <li>M12 de 10 à 11 ans.</li>
+            <li>M14 de 12 à 13 ans.</li>
+            <li>Cadets de 14 à 15 ans (M16).</li>
+            <li>Juniors de 16 à 18 ans (M18-M19).</li>
+            <li>Espoirs de 18 à 22 ans.</li>
+            <li>Seniors de 18 ans et plus.</li>
+        </ul>
+        <img src="img/rugby1.png" alt="Match de rugby" class="img60pourcent">
+    </section>
+
+    <!-- PLANNING ET ADRESSE -->
+    <section id="planning">
+        <p>
+            Tous les entraînements ont lieu au complexe sportif de rugby de Metz, à l'adresse :
+            <a href="https://maps.app.goo.gl/16sR7ydoxrwoPkCV9" target="_blank" rel="noopener">rue de Mercy, 57070 Metz</a>.
+            Les adresses des matchs vous seront envoyées à l'avance par e-mail.
+        </p>
+        <table>
+            <caption>
+                Planning de la saison 2026-2027
+            </caption>
+            <thead>
+                <tr>
+                    <th>Horaires</th>
+                    <th>Lundi</th>
+                    <th>Mardi</th>
+                    <th>Mercredi</th>
+                    <th>Jeudi</th>
+                    <th>Vendredi</th>
+                    <th>Samedi</th>
+                    <th>Dimanche</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <th>M5 à M10</th>
+                    <td></td>
+                    <td></td>
+                    <td>Entraînements de 14h à 15h30</td>
+                    <td></td>
+                    <td></td>
+                    <td>Matchs de 9h à 11h</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <th>M12 et M14</th>
+                    <td></td>
+                    <td></td>
+                    <td>Entraînements de 15h à 17h</td>
+                    <td></td>
+                    <td></td>
+                    <td>Matchs de 9h à 11h</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <th>M16 à M19</th>
+                    <td></td>
+                    <td>Entraînements de 17h à 19h</td>
+                    <td></td>
+                    <td>Entraînements de 17h30 à 19h</td>
+                    <td></td>
+                    <td>Matchs de 13h à 17h</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <th>Espoirs</th>
+                    <td></td>
+                    <td>Entraînements de 16h30 à 19h</td>
+                    <td>Entraînements de 18h à 19h</td>
+                    <td></td>
+                    <td>Entraînements de 17h à 19h</td>
+                    <td>Matchs de 10h à 17h</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <th>Seniors</th>
+                    <td>Entraînements de 18h à 19h</td>
+                    <td></td>
+                    <td></td>
+                    <td>Entraînements de 18h à 19h</td>
+                    <td></td>
+                    <td>Matchs de 16h à 20h</td>
+                    <td></td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- VIDÉO YOUTUBE -->
+    <section id="video">
+        <h2>Le rugby en vidéo</h2>
+        <p>L'origine du rugby et de ses règles expliquées en quelques minutes.</p>
+        <iframe class="video_youtube"
+            src="https://www.youtube.com/embed/cHA85tYbIjU"
+            title="Rugby : l'origine de ce sport et de ses règles"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen>
+        </iframe>
+        <p><a href="https://www.youtube.com/watch?v=cHA85tYbIjU" target="_blank" rel="noopener">Voir la vidéo sur YouTube</a></p>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <h2>Nous contacter</h2>
+        <p>Une question sur les inscriptions ou les entraînements ? Écrivez-nous.</p>
+        <p><strong>E-mail :</strong> <a href="mailto:rugby.scolaire@limayrac.fr">rugby.scolaire@limayrac.fr</a></p>
+        <!-- Le formulaire ouvre la messagerie de l'utilisateur (mailto) -->
+        <form action="mailto:rugby.scolaire@limayrac.fr" method="post" enctype="text/plain">
+            <label for="nom">Nom</label>
+            <input type="text" id="nom" name="nom" required>
+
+            <label for="mail">Adresse mail</label>
+            <input type="email" id="mail" name="mail" required>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+
+            <button type="submit">Envoyer</button>
+        </form>
+    </section>
+
+    <!-- PIED DE PAGE : adresse et liens légaux -->
+    <footer>
+        <p>Rugby à 15 - Maison des Ligues de Lorraine</p>
+        <p><a href="mentions-legales.html">Mentions légales</a> | <a href="confidentialite.html">Politique de confidentialité</a></p>
+    </footer>
 
 </body>
 </html>

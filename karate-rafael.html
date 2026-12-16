@@ -1,40 +1,59 @@
 <!DOCTYPE html>
+<!--
+    Fichier : karate-rafael.html
+    Auteur  : Rafael (base), ajustements Enzo Lacroix
+    Date    : 16/12/2026
+    Rôle    : page du karaté : données réelles du Karaté Club de Metz (entraîneurs, lieux, horaires, contact).
+    Style   : tout est dans css/main.css (aucun style dans le HTML).
+-->
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="main.css">
-    <title>karaté</title>
+    <link rel="icon" type="image/png" href="img/favicon.png">
+    <link rel="stylesheet" href="css/main.css">
+    <title>Karaté - Maison des Ligues de Lorraine</title>
 </head> 
 <body>
-  <header>
+  <!-- EN-TÊTE : logo et liens vers les pages du site -->
+  <header id="haut">
       <div>
+          <img class="logo" src="img/logo.png" alt="Logo de la Maison des Ligues de Lorraine">
           <a href="index-enzo.html">Page d'accueil</a>
-          <a href="karate-rafael.html">Karate</a>
+          <a href="karate-rafael.html" class="page_active">Karaté</a>
           <a href="hockey-matheo.html">Hockey</a>
-          <a href="rugby-a-15-etienne.html">Rubgy à 15</a>
+          <a href="rugby-a-15-etienne.html">Rugby à 15</a>
       </div>
     </header>
     
-    <nav>
+    <!-- MENU : liens vers les rubriques de la page (ancres) -->
+    <nav id="menu">
         <a href="#historique">Historique</a>
         <a href="#regles">Règles</a>
         <a href="#entraineurs">Entraîneurs</a>
         <a href="#categories">Catégories</a>
-        <a href="#lieu">Lieu</a>
+        <a href="#lieu">Lieux</a>
         <a href="#jours">Entraînements</a>
-        <a href="#calendrier">Matchs</a>
+        <a href="#calendrier">Compétitions</a>
+        <a href="#video">Vidéo</a>
         <a href="#contact">Contact</a>
     </nav>
 
 
-    <h2>historique du karaté</h2>
+    <!-- GRAND TITRE (bandeau) -->
+    <h1 class="bandeau_karate">Club de karaté de Metz</h1>
+
+    <!-- CONTENU PRINCIPAL -->
+    <main>
+    <!-- HISTORIQUE -->
+    <section id="historique">
+    <h2>Historique du karaté</h2>
     <p> <strong>Source :</strong></p> 
         <ul>
         <li><a href="https://www.hadjime.com/content/43-karate-histoire-presentation-du-karate">Hadjime</a></li>
         </ul>
             
-            Le karaté est originaire de l'archipel d’Okinawa situé au sud du Japon. 
+            <p>Le karaté est originaire de l'archipel d’Okinawa situé au sud du Japon. 
             Les échanges commerciaux entre la Chine et l’archipel étaient nombreux. L’influence des techniques de combat chinoises dans le karaté est donc indéniable.
             Au ébut du XVIIème siècle, le Japon interdit l’usage des armes à Okinawa. 
             Les premières techniques du karaté moderne ont alors vu le jour, sous le nom d’”Okinawa-te”.
@@ -42,11 +61,14 @@
             Ses démonstrations ont rencontré un franc succès auprès du public et plus particulièrement auprès du prince héritier Hirohito. C’est le fondateur du judo, Jigoro Kano, qui invita Gichin Funakoshi à enseigner le karaté dans son dojo.
             Le karaté a progressivement gagné en popularité au Japon puis à travers le monde. 
             C’est d’ailleurs aujourd’hui l’art martial le plus pratiqué au monde.</p>
+    <p class="retour_menu"><a href="#menu">Retour au menu</a></p>
+    </section>
 
-<p><section>
+<!-- RÈGLES -->
+<section id="regles">
   <h2>Les Règles du karaté</h2>
 
-  <div>
+  <div class="sources">
     <p><strong>Sources :</strong></p>
     <ul>
       <li><a href="https://www.wkf.net/news-center-new/olympic-games-karate-competition-what-is-kumite/1631" target="_blank" rel="noopener">WKF – What is Kumite ?</a></li>
@@ -97,22 +119,134 @@
     <li>Combats de 1 min 30 pour les poussins, pupilles et benjamins, et de 2 minutes pour les minimes.</li>
     <li>Aucun contact au visage et au cou, même léger.</li>
   </ul>
-</section></p>
+  <p class="retour_menu"><a href="#menu">Retour au menu</a></p>
+</section>
 
 
-<p><section>
-    <h2>Les entraineurs</h2>
-    
-    <img src="" alt="">
+<!-- ENTRAÎNEURS -->
+<section id="entraineurs">
+    <h2>Les entraîneurs</h2>
+    <p>Les cours sont donnés par les professeurs du Karaté Club de Metz (KCM), club de style Shotokan créé en 1998 et affilié à la FFK. Tous sont diplômés et titulaires du PSC 1 (premiers secours).</p>
+    <ul>
+        <li><strong>Joël Nunes</strong> : président et senseï du club, ceinture noire 7e dan, B.E.E.S. 1er degré, DEJEPS, instructeur fédéral.</li>
+        <li><strong>Isabelle Vuidart</strong> : ceinture noire 5e dan, instructrice fédérale.</li>
+        <li><strong>Landry Gerardin</strong> : ceinture noire 4e dan, instructeur fédéral.</li>
+        <li><strong>Damien Lucas</strong> : ceinture noire 4e dan, instructeur fédéral.</li>
+    </ul>
+    <p><a href="https://karateclubmetz.fr/?page_id=110" target="_blank" rel="noopener">Source : karateclubmetz.fr</a></p>
+    <p class="retour_menu"><a href="#menu">Retour au menu</a></p>
+</section>
 
+<!-- CATÉGORIES D'ÂGE -->
+<section id="categories">
+    <h2>Les catégories</h2>
+    <p>Le club accueille dès 5 ans (baby karaté de 5 à 7 ans, karaté enfant dès 7 ans, adultes). Les catégories de compétition suivent celles de la Fédération Française de Karaté (FFK). Elles dépendent de l'âge de l'enfant pendant la saison.</p>
+    <table>
+        <thead>
+            <tr><th>Catégorie</th><th>Âge indicatif</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>Mini-poussins</td><td>5 ans</td></tr>
+            <tr><td>Poussins</td><td>6 à 7 ans</td></tr>
+            <tr><td>Pupilles</td><td>8 à 9 ans</td></tr>
+            <tr><td>Benjamins</td><td>10 à 11 ans</td></tr>
+            <tr><td>Minimes</td><td>12 à 13 ans</td></tr>
+            <tr><td>Cadets</td><td>14 à 15 ans</td></tr>
+            <tr><td>Juniors</td><td>16 à 17 ans</td></tr>
+            <tr><td>Seniors</td><td>18 ans et plus</td></tr>
+        </tbody>
+    </table>
+    <p class="retour_menu"><a href="#menu">Retour au menu</a></p>
+</section>
 
+<!-- LIEUX D'ENTRAÎNEMENT -->
+<section id="lieu">
+    <h2>Lieux d'entraînement</h2>
+    <p>Le club donne ses cours sur 3 sites à Metz :</p>
+    <ul>
+        <li><strong>COSEC du Dauphiné</strong> (site principal) : <a href="https://www.google.com/maps/search/?api=1&amp;query=11+rue+du+Dauphiné+57070+Metz" target="_blank" rel="noopener">11 rue du Dauphiné, 57070 Metz (Borny)</a>. Cours enfants, baby karaté et adultes.</li>
+        <li><strong>Les Arènes</strong> : 5 avenue Louis le Débonnaire, 57000 Metz. Cours enfants, baby karaté et body karaté.</li>
+        <li><strong>Centre socio-culturel de Magny</strong> : Metz-Magny. Cours enfants.</li>
+    </ul>
+    <p class="retour_menu"><a href="#menu">Retour au menu</a></p>
+</section>
 
-    
+<!-- JOURS ET HORAIRES -->
+<section id="jours">
+    <h2>Jours d'entraînement</h2>
+    <p>Venir en tenue (kimono) et arriver à l'heure : passé l'heure, l'accès au cours n'est plus possible.</p>
+    <table>
+        <thead>
+            <tr><th>Jour</th><th>Horaires</th><th>Cours</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>Lundi</td><td>17h30 - 18h30</td><td>Enfants (Borny)</td></tr>
+            <tr><td>Lundi</td><td>18h45 - 20h15</td><td>Adultes (Borny)</td></tr>
+            <tr><td>Mardi</td><td>12h30 - 13h30</td><td>Body karaté (Arènes)</td></tr>
+            <tr><td>Mardi</td><td>17h30 - 19h30</td><td>Enfants puis ados</td></tr>
+            <tr><td>Mercredi</td><td>16h00 - 16h45</td><td>Baby karaté (5 à 7 ans)</td></tr>
+            <tr><td>Mercredi</td><td>17h00 - 18h00</td><td>Enfants (dès 7 ans)</td></tr>
+            <tr><td>Mercredi</td><td>18h30 - 19h45</td><td>Adultes</td></tr>
+            <tr><td>Jeudi</td><td>12h30 - 13h30</td><td>Body karaté (Arènes)</td></tr>
+            <tr><td>Jeudi</td><td>18h30 - 20h30</td><td>Adultes</td></tr>
+            <tr><td>Vendredi</td><td>17h45 - 20h30</td><td>Enfants, puis karaté défense training</td></tr>
+            <tr><td>Samedi</td><td>9h00 - 11h00 et 14h00 - 15h30</td><td>Enfants et compétition</td></tr>
+        </tbody>
+    </table>
+    <p class="retour_menu"><a href="#menu">Retour au menu</a></p>
+</section>
 
-</section></p>
+<!-- CALENDRIER DES COMPÉTITIONS -->
+<section id="calendrier">
+    <h2>Calendrier des compétitions</h2>
+    <p>Compétitions et événements prévus pour la saison 2026-2027.</p>
+    <table>
+        <thead>
+            <tr><th>Date</th><th>Compétition</th><th>Lieu</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>17/01/2027</td><td>Championnat de Moselle kata et kumite</td><td>Moselle</td></tr>
+            <tr><td>07/02/2027</td><td>Coupe régionale des jeunes (pupilles à minimes)</td><td>Grand Est</td></tr>
+            <tr><td>14/03/2027</td><td>Championnat Grand Est cadets, juniors, seniors</td><td>Grand Est</td></tr>
+            <tr><td>06/06/2027</td><td>Passage de grades du club</td><td>COSEC du Dauphiné, Metz</td></tr>
+        </tbody>
+    </table>
+    <p class="retour_menu"><a href="#menu">Retour au menu</a></p>
+</section>
 
+<!-- VIDÉO YOUTUBE -->
+<section id="video">
+    <h2>Le karaté en vidéo</h2>
+    <p>Les règles du kumite (combat) expliquées : points, fautes et arbitrage (vidéo en anglais).</p>
+    <iframe class="video_youtube"
+        src="https://www.youtube.com/embed/DZJQ4PBHIZc"
+        title="Les règles du karaté (WKF) expliquées"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen>
+    </iframe>
+    <p><a href="https://www.youtube.com/watch?v=DZJQ4PBHIZc" target="_blank" rel="noopener">Voir la vidéo sur YouTube</a></p>
+    <p class="retour_menu"><a href="#menu">Retour au menu</a></p>
+</section>
 
+<!-- CONTACT -->
+<section id="contact">
+    <h2>Nous contacter</h2>
+    <p>Débutant ou déjà pratiquant, vous pouvez passer au club pendant un cours : les professeurs vous renseigneront.</p>
+    <ul>
+        <li><strong>Club :</strong> Karaté Club de Metz, COSEC du Dauphiné, 11 rue du Dauphiné, 57070 Metz</li>
+        <li><strong>Président et senseï :</strong> Joël Nunes, 06 81 86 42 54</li>
+        <li><strong>E-mail :</strong> <a href="mailto:nuneskarate@yahoo.fr">nuneskarate@yahoo.fr</a></li>
+        <li><strong>Site du club :</strong> <a href="https://karateclubmetz.fr/" target="_blank" rel="noopener">karateclubmetz.fr</a></li>
+    </ul>
+    <p class="retour_menu"><a href="#menu">Retour au menu</a></p>
+</section>
+</main>
 
-
+<!-- PIED DE PAGE : adresse et liens légaux -->
+<footer>
+    <p>Karaté - Maison des Ligues de Lorraine</p>
+    <p><a href="#menu">Retour au menu</a> | <a href="#haut">Retour en haut</a></p>
+    <p><a href="mentions-legales.html">Mentions légales</a> | <a href="confidentialite.html">Politique de confidentialité</a></p>
+    </footer>
 </body>
 </html>
